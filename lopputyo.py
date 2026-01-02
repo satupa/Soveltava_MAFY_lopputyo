@@ -8,7 +8,7 @@ import folium
 
 st.title('Fysiikan loppuprojekti')
 
-# Load data from GitHub
+# projekti pyöritettävissä githubista
 BASE = "https://raw.githubusercontent.com/satupa/Soveltava_MAFY_lopputyo/main/"
 ACC_URL = BASE + "Linear%20Acceleration.csv"
 LOC_URL = BASE + "Location.csv"
@@ -16,7 +16,7 @@ LOC_URL = BASE + "Location.csv"
 df_acc = pd.read_csv(ACC_URL)
 df_loc = pd.read_csv(LOC_URL)
 
-# Pkiihtyvyys
+# kiihtyvyys
 st.header('Askelmittaus - Kiihtyvyysdata')
 plt.figure(figsize=(14,10))
 plt.subplot(3,1,1)
@@ -32,7 +32,7 @@ plt.title('Askelmittaus')
 plt.xlabel('Aika [s]')
 st.pyplot(plt.gcf())
 
-# Filtter
+# filter
 def butter_lowpass_filter(data, cutoff, nyq, order):
     normal_cutoff = cutoff / nyq
     b, a = butter(order, normal_cutoff, btype='low', analog=False)
