@@ -8,8 +8,13 @@ import folium
 
 st.title('Fysiikan loppuprojekti')
 
-df_acc = pd.read_csv("Linear Acceleration.csv")
-df_loc = pd.read_csv("Location.csv")
+# Load data from GitHub
+BASE = "https://raw.githubusercontent.com/satupa/Soveltava_MAFY_lopputyo/main/"
+ACC_URL = BASE + "Linear%20Acceleration.csv"
+LOC_URL = BASE + "Location.csv"
+
+df_acc = pd.read_csv(ACC_URL)
+df_loc = pd.read_csv(LOC_URL)
 
 # Pkiihtyvyys
 st.header('Askelmittaus - Kiihtyvyysdata')
